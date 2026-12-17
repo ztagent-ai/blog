@@ -1,6 +1,8 @@
 title: ZTAgent.ai Agent Security Blog
 description: Practical engineering notes on the tools, permissions and data that AI agents use.
 lang: en
+url: "https://blog.ztagent.ai"
+baseurl: ""
 repository: ztagent-ai/blog
 theme: null
 show_drafts: false
