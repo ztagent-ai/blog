@@ -1,0 +1,5 @@
+url: "http://127.0.0.1:3356"
+baseurl: ""
+whitelist:
+  - jekyll-feed
+  - jekyll-sitemap

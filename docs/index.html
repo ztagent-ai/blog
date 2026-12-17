@@ -1,0 +1,24 @@
+---
+layout: base
+---
+<h1 class="masthead">Agent security <em>blog.</em></h1>
+{% for post in site.posts %}
+  <a class="entry {% if forloop.first %}lead{% endif %}" href="{{ post.url | relative_url }}">
+    <div>
+      <div class="meta">
+        <span>{{ post.category | escape }}</span>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      </div>
+      <h2>{{ post.title | escape }}</h2>
+      <p>{{ post.summary | escape }}</p>
+      {% if forloop.first %}<strong>Read article <span aria-hidden="true">→</span></strong>{% endif %}
+    </div>
+    {% if forloop.first %}
+      <img src="{{ '/assets/tide.jpg' | relative_url }}" alt="" width="960" height="720">
+    {% else %}
+      <span class="arrow" aria-hidden="true">→</span>
+    {% endif %}
+  </a>
+{% else %}
+  <p>There are no published articles yet.</p>
+{% endfor %}

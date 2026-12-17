@@ -1,0 +1,18 @@
+---
+layout: base
+---
+<article>
+  <a class="back" href="{{ '/' | relative_url }}">← All articles</a>
+  <div class="meta">
+    <span>{{ page.category | escape }}</span>
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+    <span>{{ page.author | escape }}</span>
+  </div>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="standfirst">{{ page.summary | escape }}</p>
+  <div class="prose">{{ content }}</div>
+  {% assign related = page.previous | default: page.next %}
+  {% if related %}
+    <a class="related" href="{{ related.url | relative_url }}">Read next <span>{{ related.title | escape }} →</span></a>
+  {% endif %}
+</article>

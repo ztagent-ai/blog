@@ -1,0 +1,20 @@
+title: ZTAgent.ai Agent Security Blog
+description: Practical engineering notes on the tools, permissions and data that AI agents use.
+lang: en
+repository: ztagent-ai/blog
+theme: null
+show_drafts: false
+timezone: UTC
+permalink: /:slug/
+future: false
+strict_front_matter: true
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: article
+      author: ZTAgent.ai
